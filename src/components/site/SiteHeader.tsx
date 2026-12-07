@@ -5,7 +5,6 @@ import { useState } from "react";
 import { firm } from "@/lib/site";
 import { useAuthUser } from "@/hooks/useAuthUser";
 import { supabase } from "@/integrations/supabase/client";
-import caLogo from "@/assets/ca-logo.png.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -33,7 +32,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
       <div className="container-site flex h-16 items-center justify-between gap-4">
         <Link to="/" className="flex items-center gap-3">
-          <img src={caLogo.url} alt="CA logo" width={60} height={40} fetchPriority="high" className="h-10 w-[60px] shrink-0 object-contain" />
+          <img src="/logo.png" alt="CA logo" width={60} height={40} fetchPriority="high" className="h-10 w-[60px] shrink-0 object-contain" />
           <span className="leading-tight">
             <span className="block font-display text-lg font-bold text-primary">{firm.name}</span>
             <span className="block text-[11px] uppercase tracking-[0.18em] text-muted-foreground">{firm.tagline}</span>
