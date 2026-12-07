@@ -29,6 +29,7 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 - Site content/data lives in src/lib/site.ts so pages stay reusable; phase 2 moves it to Cloud for the admin.
+- Header brand images use CDN asset pointers with fixed dimensions; derive the local favicon from the same mark to keep branding consistent.
 - Public enquiry and booking forms save through server functions into Cloud tables; submission tables remain service-role only until the authenticated admin area is added.
 - Admin access requires both a public.user_roles admin row and the approved email checked by public.is_approved_admin(); requireSupabaseAuth server functions repeat that check, and roles are never stored on profiles or decided only in the browser.
 - The app has exactly one supabase.auth.onAuthStateChange listener, in src/routes/__root.tsx, which feeds the src/lib/auth-session.ts snapshot store that header/footer affordances read.
