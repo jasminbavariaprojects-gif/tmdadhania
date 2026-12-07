@@ -86,9 +86,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "TM Dadhania & Co | Chartered Accountants, Mumbai" },
+      { title: "TMD & Associates | Chartered Accountants, Mumbai" },
       { name: "description", content: "Chartered Accountants in Mumbai offering income tax, GST, audit, accounting and company compliance services." },
-      { property: "og:title", content: "TM Dadhania & Co | Chartered Accountants" },
+      { property: "og:title", content: "TMD & Associates | Chartered Accountants" },
       { property: "og:description", content: "Income tax, GST, audit, accounting and ROC compliance services in Mumbai." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

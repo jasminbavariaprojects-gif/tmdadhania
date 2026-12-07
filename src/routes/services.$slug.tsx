@@ -11,9 +11,9 @@ export const Route = createFileRoute("/services/$slug")({
     return { slug: s.slug, title: s.title, short: s.short };
   },
   head: ({ loaderData }) => ({ meta: loaderData ? [
-    { title: `${loaderData.title} Services in Mumbai | TM Dadhania & Co` },
+    { title: `${loaderData.title} Services in Mumbai | TMD & Associates` },
     { name: "description", content: loaderData.short },
-    { property: "og:title", content: `${loaderData.title} | TM Dadhania & Co` },
+    { property: "og:title", content: `${loaderData.title} | TMD & Associates` },
     { property: "og:description", content: loaderData.short },
   ] : [{ title: "Service not found" }, { name: "robots", content: "noindex" }] }),
   component: ServicePage,

@@ -5,9 +5,9 @@ import { services } from "@/lib/site";
 
 export const Route = createFileRoute("/services/")({
   head: () => ({ meta: [
-    { title: "CA Services in Mumbai — Income Tax, GST, Audit, ROC | TM Dadhania & Co" },
+    { title: "CA Services in Mumbai — Income Tax, GST, Audit, ROC | TMD & Associates" },
     { name: "description", content: "Income tax, GST, tax planning, auditing, accounting, company registration, ROC compliance, TDS and business consultancy." },
-    { property: "og:title", content: "Our Services | TM Dadhania & Co" },
+    { property: "og:title", content: "Our Services | TMD & Associates" },
     { property: "og:description", content: "Tax, audit, accounting and compliance services." },
   ] }),
   component: () => (

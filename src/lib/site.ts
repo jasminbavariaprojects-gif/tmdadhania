@@ -1,8 +1,8 @@
 import { Calculator, Receipt, LineChart, ShieldCheck, BookOpen, Building2, FileCheck2, Percent, Briefcase, Rocket, Store, Factory, Landmark, Users } from "lucide-react";
 
 export const firm = {
-  name: "TM Dadhania & Co",
-  short: "TM Dadhania & Co",
+  name: "TMD & Associates",
+  short: "TMD & Associates",
   tagline: "Chartered Accountants",
   city: "Mumbai",
   address: "[Office address], Mumbai, Maharashtra",

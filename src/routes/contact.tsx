@@ -6,9 +6,9 @@ import { firm, whatsappLink } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({ meta: [
-    { title: "Contact Us & Book a Consultation | TM Dadhania & Co" },
-    { name: "description", content: "Address, phone, email, map and consultation booking for TM Dadhania & Co, Mumbai." },
-    { property: "og:title", content: "Contact TM Dadhania & Co" },
+    { title: "Contact Us & Book a Consultation | TMD & Associates" },
+    { name: "description", content: "Address, phone, email, map and consultation booking for TMD & Associates, Mumbai." },
+    { property: "og:title", content: "Contact TMD & Associates" },
     { property: "og:description", content: "Book a consultation or send an enquiry." },
   ] }),
   component: Contact,

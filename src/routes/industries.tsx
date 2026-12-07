@@ -4,7 +4,7 @@ import { industries } from "@/lib/site";
 
 export const Route = createFileRoute("/industries")({
   head: () => ({ meta: [
-    { title: "Industries We Serve | TM Dadhania & Co" },
+    { title: "Industries We Serve | TMD & Associates" },
     { name: "description", content: "CA services for startups, SMEs, manufacturing, retail and corporate clients." },
     { property: "og:title", content: "Industries We Serve" },
     { property: "og:description", content: "Startups, SMEs, manufacturing, retail and corporate." },

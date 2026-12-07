@@ -4,9 +4,9 @@ import { posts } from "@/lib/site";
 
 export const Route = createFileRoute("/blog/")({
   head: () => ({ meta: [
-    { title: "Tax Updates, GST News & Articles | TM Dadhania & Co Blog" },
+    { title: "Tax Updates, GST News & Articles | TMD & Associates Blog" },
     { name: "description", content: "Income tax updates, GST news and practical financial articles." },
-    { property: "og:title", content: "Blog | TM Dadhania & Co" },
+    { property: "og:title", content: "Blog | TMD & Associates" },
     { property: "og:description", content: "Tax updates, GST news and financial articles." },
   ] }),
   component: () => (

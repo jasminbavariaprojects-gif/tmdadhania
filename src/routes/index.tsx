@@ -7,9 +7,9 @@ import { EnquiryForm } from "@/components/site/EnquiryForm";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Chartered Accountants in Mumbai | TM Dadhania & Co" },
+      { title: "Chartered Accountants in Mumbai | TMD & Associates" },
       { name: "description", content: "Income tax, GST, audit, accounting, company registration and ROC compliance services by a Chartered Accountant firm in Mumbai." },
-      { property: "og:title", content: "TM Dadhania & Co — Chartered Accountants" },
+      { property: "og:title", content: "TMD & Associates — Chartered Accountants" },
       { property: "og:description", content: "Tax, audit, accounting and compliance services for individuals and businesses." },
     ],
   }),

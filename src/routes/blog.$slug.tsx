@@ -8,7 +8,7 @@ export const Route = createFileRoute("/blog/$slug")({
     return p;
   },
   head: ({ loaderData }) => ({ meta: loaderData ? [
-    { title: `${loaderData.title} | TM Dadhania & Co` },
+    { title: `${loaderData.title} | TMD & Associates` },
     { name: "description", content: loaderData.excerpt },
     { property: "og:title", content: loaderData.title },
     { property: "og:description", content: loaderData.excerpt },

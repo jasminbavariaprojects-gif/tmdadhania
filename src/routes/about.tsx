@@ -5,9 +5,9 @@ import { firm } from "@/lib/site";
 
 export const Route = createFileRoute("/about")({
   head: () => ({ meta: [
-    { title: "About Us | TM Dadhania & Co, Chartered Accountants" },
-    { name: "description", content: "Firm profile, mission, vision and team of TM Dadhania & Co, Chartered Accountants in Mumbai." },
-    { property: "og:title", content: "About TM Dadhania & Co" },
+    { title: "About Us | TMD & Associates, Chartered Accountants" },
+    { name: "description", content: "Firm profile, mission, vision and team of TMD & Associates, Chartered Accountants in Mumbai." },
+    { property: "og:title", content: "About TMD & Associates" },
     { property: "og:description", content: "Our firm profile, mission, vision and team." },
   ] }),
   component: About,
